@@ -23,7 +23,7 @@ Algorithms practice using Python.
 | Day | Status    |
 |-----|-----------|
 | 01  | Completed |
-| 02  | Pending   |
+| 02  | Completed |
 
 ## Goal
 Solve 1-2 DSA problems daily
