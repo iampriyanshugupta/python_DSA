@@ -1,0 +1,16 @@
+arr = [10, 20, 30, 40, 50]
+
+left = 0
+right = len(arr) - 1
+
+while left < right:
+    arr[left],arr[right] = arr[right], arr[left]
+    left += 1
+    right -= 1  
+
+print("Reversed array:", arr)
+
+"""Two pointer approach to reverse an array in place.
+Time Complexity: O(n)
+Space Complexity: O(1)
+"""
