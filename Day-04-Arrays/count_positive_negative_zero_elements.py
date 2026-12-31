@@ -15,3 +15,8 @@ for num in arr:
 print("Positive elements:", positive)
 print("Negative elements:", negative)
 print("Zero elements:", zero)
+
+"""
+Time complexity: O(n)
+Space complexity: O(1)
+"""
