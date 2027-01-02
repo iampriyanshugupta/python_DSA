@@ -27,6 +27,7 @@ Algorithms practice using Python.
 | 03  | Completed |
 | 04  | Completed |
 | 05  | Completed |
+| 06  | Completed |
 
 ## Goal
 Solve 1-2 DSA problems daily
